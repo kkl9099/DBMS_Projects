@@ -1,0 +1,152 @@
+Executing query 1:
+(8,)
+
+Executing query 2:
+('Paul', 'Olowski', Decimal('536.75'))
+('George', 'Williams', Decimal('768.93'))
+
+Executing query 3:
+('Kathy', 'Smith', Decimal('345.86'))
+('James', 'Brown', Decimal('221.19'))
+('Anne', 'Farriss', Decimal('216.55'))
+
+Executing query 4:
+(1001, Decimal('24.9400'))
+(1002, Decimal('9.9800'))
+(1003, Decimal('153.8500'))
+(1004, Decimal('34.8700'))
+(1005, Decimal('70.4400'))
+(1006, Decimal('397.8300'))
+(1007, Decimal('34.9700'))
+(1008, Decimal('399.1500'))
+
+Executing query 5:
+(Decimal('15084.52'),)
+
+Executing query 6:
+(10012, 'Smith', 'Kathy', Decimal('345.86'))
+(10013, 'Olowski', 'Paul', Decimal('536.75'))
+(10016, 'Brown', 'James', Decimal('221.19'))
+(10017, 'Williams', 'George', Decimal('768.93'))
+(10018, 'Farriss', 'Anne', Decimal('216.55'))
+
+Executing query 7:
+(10011, 1002, datetime.datetime(2018, 1, 16, 12, 0), 'Rat-tail file 1/8-in. fine', Decimal('2.00'), Decimal('4.99'), Decimal('9.9800'))
+(10011, 1004, datetime.datetime(2018, 1, 17, 12, 0), 'Rat-tail file 1/8-in. fine', Decimal('3.00'), Decimal('4.99'), Decimal('14.9700'))
+(10011, 1004, datetime.datetime(2018, 1, 17, 12, 0), 'Claw hammer', Decimal('2.00'), Decimal('9.95'), Decimal('19.9000'))
+(10011, 1008, datetime.datetime(2018, 1, 17, 12, 0), 'Claw hammer', Decimal('1.00'), Decimal('9.95'), Decimal('9.9500'))
+(10011, 1008, datetime.datetime(2018, 1, 17, 12, 0), 'Steel matting 4\'x8\'x1/6" .5" mesh', Decimal('3.00'), Decimal('119.95'), Decimal('359.8500'))
+(10011, 1008, datetime.datetime(2018, 1, 17, 12, 0), 'PVC pipe 3.5-in. 8-ft', Decimal('5.00'), Decimal('5.87'), Decimal('29.3500'))
+(10012, 1003, datetime.datetime(2018, 1, 16, 12, 0), 'B&D cordless drill 1/2-in.', Decimal('1.00'), Decimal('38.95'), Decimal('38.9500'))
+(10012, 1003, datetime.datetime(2018, 1, 16, 12, 0), 'Hrd. cloth 1/4-in. 2x50', Decimal('1.00'), Decimal('39.95'), Decimal('39.9500'))
+(10012, 1003, datetime.datetime(2018, 1, 16, 12, 0), '7.25-in. pwr. saw blade', Decimal('5.00'), Decimal('14.99'), Decimal('74.9500'))
+(10014, 1001, datetime.datetime(2018, 1, 16, 12, 0), 'Claw hammer', Decimal('1.00'), Decimal('9.95'), Decimal('9.9500'))
+(10014, 1001, datetime.datetime(2018, 1, 16, 12, 0), '7.25-in. pwr. saw blade', Decimal('1.00'), Decimal('14.99'), Decimal('14.9900'))
+(10014, 1006, datetime.datetime(2018, 1, 17, 12, 0), 'B&D jigsaw 12-in. Blade', Decimal('1.00'), Decimal('109.92'), Decimal('109.9200'))
+(10014, 1006, datetime.datetime(2018, 1, 17, 12, 0), 'Claw hammer', Decimal('1.00'), Decimal('9.95'), Decimal('9.9500'))
+(10014, 1006, datetime.datetime(2018, 1, 17, 12, 0), 'Hicut chain saw 16 in.', Decimal('1.00'), Decimal('256.99'), Decimal('256.9900'))
+(10014, 1006, datetime.datetime(2018, 1, 17, 12, 0), '1.25-in. metal screw 25', Decimal('3.00'), Decimal('6.99'), Decimal('20.9700'))
+(10015, 1007, datetime.datetime(2018, 1, 17, 12, 0), '7.25-in. pwr. saw blade', Decimal('2.00'), Decimal('14.99'), Decimal('29.9800'))
+(10015, 1007, datetime.datetime(2018, 1, 17, 12, 0), 'Rat-tail file 1/8-in. fine', Decimal('1.00'), Decimal('4.99'), Decimal('4.9900'))
+(10018, 1005, datetime.datetime(2018, 1, 17, 12, 0), 'PVC pipe 3.5-in. 8-ft', Decimal('12.00'), Decimal('5.87'), Decimal('70.4400'))
+
+Executing query 8:
+(Decimal('1126'),)
+
+Executing query 9:
+('11QER/31', 'Power painter 15 psi. 3-nozzle', 25595, 'Rubicon Systems', 'Orton', '904', '456-0092')
+('13-Q2/P2', '7.25-in. pwr. saw blade', 21344, 'Gomez Bros.', 'Ortega', '615', '889-2546')
+('14-Q1/L3', '9.00-in. pwr. saw blade', 21344, 'Gomez Bros.', 'Ortega', '615', '889-2546')
+('1546-QQ2', 'Hrd. cloth 1/4-in. 2x50', 23119, 'Randsets Ltd.', 'Anderson', '901', '678-3998')
+('1558-QW1', 'Hrd. cloth 1/2-in. 3x50', 23119, 'Randsets Ltd.', 'Anderson', '901', '678-3998')
+('2232/QTY', 'B&D jigsaw 12-in. Blade', 24288, 'ORDVA Inc.', 'Hakford', '615', '898-1234')
+('2232/QWE', 'B&D jigsaw 8-in. blade', 24288, 'ORDVA Inc.', 'Hakford', '615', '898-1234')
+('2238/QPD', 'B&D cordless drill 1/2-in.', 25595, 'Rubicon Systems', 'Orton', '904', '456-0092')
+('23109-HB', 'Claw hammer', 21225, 'Bryson Inc.', 'Smithson', '615', '223-3234')
+('54778-2T', 'Rat-tail file 1/8-in. fine', 21344, 'Gomez Bros.', 'Ortega', '615', '889-2546')
+('89-WRE-Q', 'Hicut chain saw 16 in.', 24288, 'ORDVA Inc.', 'Hakford', '615', '898-1234')
+('SM-18277', '1.25-in. metal screw 25', 21225, 'Bryson Inc.', 'Smithson', '615', '223-3234')
+('SW-23116', '2.5-in. wd. screw 50', 21231, 'D&E Supply', 'Singh', '615', '228-3245')
+('WR3/TT3', 'Steel matting 4\'x8\'x1/6" .5" mesh', 25595, 'Rubicon Systems', 'Orton', '904', '456-0092')
+
+Executing query 10:
+(10014, 1001, datetime.datetime(2018, 1, 16, 12, 0), datetime.datetime(2018, 3, 17, 12, 0))
+(10011, 1002, datetime.datetime(2018, 1, 16, 12, 0), datetime.datetime(2018, 3, 17, 12, 0))
+(10012, 1003, datetime.datetime(2018, 1, 16, 12, 0), datetime.datetime(2018, 3, 17, 12, 0))
+(10011, 1004, datetime.datetime(2018, 1, 17, 12, 0), datetime.datetime(2018, 3, 18, 12, 0))
+(10018, 1005, datetime.datetime(2018, 1, 17, 12, 0), datetime.datetime(2018, 3, 18, 12, 0))
+(10014, 1006, datetime.datetime(2018, 1, 17, 12, 0), datetime.datetime(2018, 3, 18, 12, 0))
+(10015, 1007, datetime.datetime(2018, 1, 17, 12, 0), datetime.datetime(2018, 3, 18, 12, 0))
+(10011, 1008, datetime.datetime(2018, 1, 17, 12, 0), datetime.datetime(2018, 3, 18, 12, 0))
+
+Executing query 11:
+(1001, 2, Decimal('25'))
+(1002, 1, Decimal('10'))
+(1003, 3, Decimal('154'))
+(1004, 2, Decimal('35'))
+(1005, 1, Decimal('70'))
+(1006, 4, Decimal('398'))
+(1007, 2, Decimal('35'))
+(1008, 3, Decimal('399'))
+
+Executing query 12:
+(None, 2)
+(21225, 2)
+(21231, 1)
+(21344, 3)
+(23119, 2)
+(24288, 3)
+(25595, 3)
+
+Executing query 13:
+('TN', 5)
+('FL', 3)
+('KY', 1)
+('GA', 2)
+
+Executing query 14:
+(None, Decimal('20'), Decimal('10'))
+(21225, Decimal('17'), Decimal('8'))
+(21231, Decimal('8'), Decimal('8'))
+(21344, Decimal('37'), Decimal('12'))
+(23119, Decimal('84'), Decimal('42'))
+(24288, Decimal('467'), Decimal('156'))
+(25595, Decimal('269'), Decimal('90'))
+
+Executing query 15:
+(10011, 'Dunne', 'Leona', 'K', '713', '894-1238', Decimal('0.00'))
+(10015, "O'Brian", 'Amy', 'B', '713', '442-3381', Decimal('0.00'))
+(10014, 'Orlando', 'Myron', '', '615', '222-1672', Decimal('0.00'))
+(10010, 'Ramas', 'Alfred', 'A', '615', '844-2573', Decimal('0.00'))
+(10019, 'Smith', 'Olette', 'K', '615', '297-3809', Decimal('0.00'))
+(10018, 'Farriss', 'Anne', 'G', '713', '382-7185', Decimal('216.55'))
+(10016, 'Brown', 'James', 'G', '615', '297-1228', Decimal('221.19'))
+(10012, 'Smith', 'Kathy', 'W', '615', '894-2285', Decimal('345.86'))
+(10013, 'Olowski', 'Paul', 'F', '615', '894-2180', Decimal('536.75'))
+(10017, 'Williams', 'George', '', '615', '290-2556', Decimal('768.93'))
+
+Executing query 16:
+(16,)
+
+Executing query 17:
+(10013, 'Olowski', 'Paul', 'F', '615', '894-2180', Decimal('536.75'))
+
+Executing query 18:
+(10010, 'Ramas', 'Alfred', 'A', '615', '844-2573', Decimal('0.00'))
+(10011, 'Dunne', 'Leona', 'K', '713', '894-1238', Decimal('0.00'))
+(10012, 'Smith', 'Kathy', 'W', '615', '894-2285', Decimal('345.86'))
+
+Executing query 19:
+(10014, 'Orlando', 'Myron', 1001, datetime.datetime(2018, 1, 16, 12, 0))
+(10011, 'Dunne', 'Leona', 1002, datetime.datetime(2018, 1, 16, 12, 0))
+(10012, 'Smith', 'Kathy', 1003, datetime.datetime(2018, 1, 16, 12, 0))
+(10011, 'Dunne', 'Leona', 1004, datetime.datetime(2018, 1, 17, 12, 0))
+(10018, 'Farriss', 'Anne', 1005, datetime.datetime(2018, 1, 17, 12, 0))
+(10014, 'Orlando', 'Myron', 1006, datetime.datetime(2018, 1, 17, 12, 0))
+(10015, "O'Brian", 'Amy', 1007, datetime.datetime(2018, 1, 17, 12, 0))
+(10011, 'Dunne', 'Leona', 1008, datetime.datetime(2018, 1, 17, 12, 0))
+
+Executing query 20:
+('23114-AA', 'Sledge hammer 12 lb.', datetime.datetime(2018, 1, 2, 0, 0), 8, 5, Decimal('14.40'), Decimal('0.05'), None)
+('PVC23DRT', 'PVC pipe 3.5-in. 8-ft', datetime.datetime(2018, 2, 20, 0, 0), 188, 75, Decimal('5.87'), Decimal('0.00'), None)
+
